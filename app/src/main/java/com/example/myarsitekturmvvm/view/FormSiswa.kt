@@ -104,7 +104,8 @@ fun FormSiswa(
             }
 
             Spacer(modifier = Modifier.height(10.dp))
-            
+
+            // TEXTFIELD ALAMAT (tetap sama)
             OutlinedTextField(
                 value = txtAlamat,
                 singleLine = true,
@@ -113,6 +114,17 @@ fun FormSiswa(
                 label = { Text(text = "Alamat Lengkap") },
                 onValueChange = { txtAlamat = it }
             )
+
+            Spacer(modifier = Modifier.height(20.dp))
+
+            // BUTTON SUBMIT
+            Button(
+                modifier = Modifier.width(250.dp),
+                enabled = txtAlamat.isNotEmpty(),
+                onClick = { onSubmitButtonClicked(listData) }
+            ) {
+                Text(stringResource(id = R.string.submit))
+            }
         }
     }
 }
