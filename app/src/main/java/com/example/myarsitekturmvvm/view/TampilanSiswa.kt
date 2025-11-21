@@ -29,7 +29,7 @@ import com.example.myarsitekturmvvm.model.Siswa   // << kamu tambahkan ini
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun TampilData(
+fun TampilanSiswa(
     statusUISiswa: Siswa,
     onBackBtnClick: () -> Unit
 ) {

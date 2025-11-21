@@ -81,7 +81,7 @@ fun FormSiswa(
                     .padding(12.dp)
                     .width(250.dp),
                 thickness = 1.dp,
-                color = Color.Blue
+                color = Color.Black
             )
 
             // RADIO BUTTON
